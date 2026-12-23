@@ -43,13 +43,4 @@ This is a frontend prototype. It does **not** yet have:
 - Admin permissions or a protected admin dashboard
 - Email/SMS notifications, shipping integration or tax calculation
 
-Do not collect real customer data or accept real payments with this demo. For production, add a backend (for example Python Flask), MySQL database, secure authentication, server-side validation, admin authorization, payment provider integration and HTTPS.
 
-## Suggested next development stage
-
-1. Create Flask backend and MySQL schema.
-2. Add secure registration/login and roles (customer/admin).
-3. Replace sample products with database-driven inventory and image uploads.
-4. Store carts, orders, addresses and reviews in MySQL.
-5. Build a protected admin dashboard.
-6. Integrate a supported payment provider and order notifications.
