@@ -9,7 +9,7 @@ A responsive shoe-store frontend built with HTML, CSS and vanilla JavaScript. It
 3. Double-click `index.html` to open it in Chrome, Edge or Firefox.
 4. Internet is required for Google Fonts and the Unsplash product photography. The shop interactions run in your browser.
 
-Recommended: use the VS Code Live Server extension and open `index.html` with Live Server.
+open using this url https://nikeshoesmarket.vercel.app/
 
 ## Included features
 
